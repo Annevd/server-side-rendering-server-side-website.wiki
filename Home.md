@@ -2,11 +2,11 @@ Welcome to the server-side-rendering-server-side-website wiki!
 
 ## DLC
 
-- [Analyseren]()
-- [Ontwerpen]()
-- [Bouwen]()
-- [Integreren]()
-- [Testen]()
+- [Analyseren](https://github.com/Annevd/server-side-rendering-server-side-website/wiki/1.-Analyseren)
+- [Ontwerpen](https://github.com/Annevd/server-side-rendering-server-side-website/wiki/2.-Ontwerpen)
+- [Bouwen](https://github.com/Annevd/server-side-rendering-server-side-website/wiki/3.-Bouwen)
+- [Integreren](https://github.com/Annevd/server-side-rendering-server-side-website/wiki/4.-Integreren)
+- [Testen](https://github.com/Annevd/server-side-rendering-server-side-website/wiki/5.-Testen)
 
 ### Overig
 
