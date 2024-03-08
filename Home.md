@@ -17,7 +17,7 @@ Welcome to the server-side-rendering-server-side-website wiki!
 - [ ] Eerste versie + code/design review
 
 ### Week 2:
-- [ ] Website af + sprint review
+- [ ] Sprint review
 
 
 ## DoD
