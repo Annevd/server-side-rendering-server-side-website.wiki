@@ -14,7 +14,7 @@ Welcome to the server-side-rendering-server-side-website wiki!
 ## Sprint planning
 
 ### Week 1:
-- [ ] Eerste versie + code/design review
+- [x] Eerste versie + code/design review
 
 ### Week 2:
 - [ ] Sprint review
