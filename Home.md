@@ -10,6 +10,7 @@ Welcome to the server-side-rendering-server-side-website wiki!
 
 ### Overig
 
+- [Sprint review](https://github.com/Annevd/server-side-rendering-server-side-website/wiki/Sprint-review)
 
 ## Sprint planning
 
