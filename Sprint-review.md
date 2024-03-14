@@ -1,6 +1,8 @@
 ## ⚪ 14 maart 2024:
 ### Sprint review
 
+Vandaag kwamen we op school samen met de opdrachtgevers van TuMi Mundo en heeft iedereen zijn/haar website gepresenteerd en toegelicht. Aan de hand hiervan hebben wij nieuwe ideeën besproken, feedback ontvangen en vragen gesteld.
+
 **Vragen:**
 
 - _Wat zijn de groene knoppen?:_
