@@ -5,4 +5,9 @@
 
 ### Feedback
 
--
+- Alleen na de eerste keer klikken op play krijg je story settings, daarna moet je naar account instellingen om het te veranderen.
+- Sleep mode is misschien beter voor bij de playlists instellingen.
+- Shuffle opties bij playlists.
+- Sleep mode & shuffle misschien mooi op één regel in de playlist.
+- Ín het verhaal een knopje waar je basic instellingen snel bij de stories kan veranderen.
+
