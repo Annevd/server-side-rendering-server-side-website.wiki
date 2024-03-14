@@ -33,3 +33,5 @@ Het hangt er vanaf vanaf waar je erin komt. Dit kan dus verschillen aan de hand 
 - Stories in de breedte bij all stories: Als je hem responsive maakt dat de story card dezelfde breedte houdt maar dat je meerdere stories naast elkaar ziet.
 
 Volgende sprint zal de focus liggen op het toevoegen van playlists.
+
+De volgende sprint review zal plaatsvinden op 4 april om 10:00.
