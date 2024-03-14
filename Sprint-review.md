@@ -23,6 +23,7 @@ Het hangt er vanaf vanaf waar je erin komt. Dit kan dus verschillen aan de hand 
 - Misschien waar nodig een rondje om icoontjes toevoegen voor toegankelijkheid.
 - Voeg playlist toe vóór aan in plaat van op het eind
 - Ander menu voor desktop? misschien geen hamburger menu
+- Playlist maken: verhalen toevoegen, naam geven, foto toevoegen of preset kiezen.
 
 ### Persoonlijke feedback
 
