@@ -1,7 +1,12 @@
 ## ⚪ 14 maart 2024:
 ### Sprint review
 
+**Vragen:**
 
+- _Wat zijn de groene knoppen?:_
+het zijn verschillende fases waar tussen je misschien wel zou willen wisselen. Voor nu is alleen de eerste fase er nog.
+- _Als je wisselt van taal, veranderd dan alleen de taal van het verhaal of veranderd het hele verhaal ook?:_
+Het hangt er vanaf vanaf waar je erin komt. Dit kan dus verschillen aan de hand van wat je native language is. Voor ouders is in de story active de vertaling beschikbaar.
 
 ### Algemene feedback
 
@@ -9,8 +14,10 @@
 - Sleep mode is misschien beter voor bij de playlists instellingen.
 - Shuffle opties bij playlists.
 - Sleep mode & shuffle misschien mooi op één regel in de playlist.
-- Op een of andere manier laten zien welke talen er in een playlist zitten? d.m.v vlaggetjes
+- Op een of andere manier laten zien welke talen er in een playlist zitten? d.m.v vlaggetjes.
 - Ín het verhaal een knopje waar je basic instellingen snel bij de stories kan veranderen.
+- Waarom zijn de aanbevolen playlists aanbevolen? Misschien in de playlists zelf zetten.
+- Contrastprobleem: alleen een groene outline om de witte tekst op paars? Of de kleuren gewoon veranderen totdat ze wél toegankelijk zijn. Als blauw wel goed is kan je dat doen in plaats van groen.
 
 ### Persoonlijke feedback
 
