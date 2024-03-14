@@ -31,3 +31,5 @@ Het hangt er vanaf vanaf waar je erin komt. Dit kan dus verschillen aan de hand 
 - In verschillende talen is het sorteren/filteren weer anders, sorteren op een spreker misschien.
 - 5 filter mogelijkheden lijkt hem goed.
 - Stories in de breedte bij all stories: Als je hem responsive maakt dat de story card dezelfde breedte houdt maar dat je meerdere stories naast elkaar ziet.
+
+Volgende sprint zal de focus liggen op het toevoegen van playlists.
