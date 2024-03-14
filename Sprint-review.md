@@ -9,6 +9,7 @@
 - Sleep mode is misschien beter voor bij de playlists instellingen.
 - Shuffle opties bij playlists.
 - Sleep mode & shuffle misschien mooi op één regel in de playlist.
+- Op een of andere manier laten zien welke talen er in een playlist zitten? d.m.v vlaggetjes
 - Ín het verhaal een knopje waar je basic instellingen snel bij de stories kan veranderen.
 
 ### Persoonlijke feedback
