@@ -18,7 +18,13 @@ Het hangt er vanaf vanaf waar je erin komt. Dit kan dus verschillen aan de hand 
 - Ín het verhaal een knopje waar je basic instellingen snel bij de stories kan veranderen.
 - Waarom zijn de aanbevolen playlists aanbevolen? Misschien in de playlists zelf zetten.
 - Contrastprobleem: alleen een groene outline om de witte tekst op paars? Of de kleuren gewoon veranderen totdat ze wél toegankelijk zijn. Als blauw wel goed is kan je dat doen in plaats van groen.
+- Misschien waar nodig een rondje om icoontjes toevoegen voor toegankelijkheid.
+- Voeg playlist toe vóór aan in plaat van op het eind
+- Ander menu voor desktop? misschien geen hamburger menu
 
 ### Persoonlijke feedback
 
-- 
+- Smart zoekbalk, waar als je zoekt dat het al automatisch ingevuld word.
+- In verschillende talen is het sorteren/filteren weer anders, sorteren op een spreker misschien.
+- 5 filter mogelijkheden lijkt hem goed.
+- Stories in de breedte bij all stories: Als je hem responsive maakt dat de story card dezelfde breedte houdt maar dat je meerdere stories naast elkaar ziet.
